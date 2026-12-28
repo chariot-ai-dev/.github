@@ -42,9 +42,9 @@ Use stable identifiers for formal requirements and decisions (exact naming schem
 
 ## 5. Repository and agent working rules
 
-- A task has one responsible actor, named scope, owner/reviewer and acceptance evidence. Prefer small reviewable PRs.
-- When Codex and Claude work concurrently, use separate Git worktrees and branches. Coordinate exclusive ownership of edited files; no concurrent writes to the same working tree, branch or large integration change.
-- Each repo should have AGENTS.md pointing to applicable governance and local constraints; CLAUDE.md may link common guidance and implementation responsibilities. Do not create conflicting copies of rules.
+- A task has one responsible actor, named scope, owner/reviewer and acceptance evidence. Work goes through a subject on `main`, without pull requests; review is a subject step on exact commits (owner, 2026-12-28).
+- When Codex and Claude work concurrently, use separate checkouts. Coordinate exclusive ownership of edited files; no concurrent writes to the same working tree, branch or large integration change.
+- Agent working knowledge lives in one place: the `chariot` skill in chariot-skills. No per-repository AGENTS.md or CLAUDE.md (owner, 2026-12-28).
 - Keep main as the reviewed integration baseline. Propose branch protection and required checks separately; do not claim they are configured yet.
 - Commit source and documentation, not generated bazel symlinks, compiled binaries or packages. Store released build outputs/test artifacts under identifiable versions with integrity checks and provenance.
 - Exact dependency pins should identify repository and commit; one master lock file (proposed sources.lock.json), not floating development branches or implicit sibling checkouts. Define lock schema and transition plan after surveying existing architecture.
