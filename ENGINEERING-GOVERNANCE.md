@@ -1,8 +1,8 @@
 # Chariot Engineering Governance
 
 **Document ID:** CH-GOV-001  
-**Status:** Proposed — owner review required  
-**Draft:** 2026-12-28  
+**Status:** Accepted — project owner authorized establishment of engineering governance  
+**Revision:** 1.0 — governance baseline  
 **Scope:** chariot-ai-dev repositories and Chariot integration activities.
 
 ## 1. Engineering intent
@@ -34,7 +34,7 @@ A role assignment is not permission to change public visibility, delete history,
 
 Use relative/document links and exact repo/commit references. If a chat makes a decision, capture it in Git as a proposed/accepted ADR or relevant requirement; do not promote it solely because an agent asserted it. Research source: [research archive](https://github.com/chariot-ai-dev/chariot-docs/tree/main/research).
 
-## 4. Document control (proposed)
+## 4. Document control
 
 Each authoritative document must identify scope, owner, status, revision and references. Proposed hierarchy: system definition → requirements → architecture/interface contracts → design → implementation → verification evidence. Safety constraints and verification requirements must be explicit, not implicit in design prose. ADRs capture context, options, decision, rationale, consequences and status. Status must distinguish proposed, accepted, superseded and rejected; historical source material also distinguishes reported, observed, estimated and measured.
 
@@ -70,6 +70,6 @@ Maintain staged verification: static/code/unit checks → reproducible simulatio
 
 - Preserve historical research and source inventory in chariot-docs/research (started).
 - Obtain the [read-only Opus evidence survey](https://github.com/chariot-ai-dev/chariot-docs/blob/main/research/opus-evidence-survey-request.md), missing original conversation/diagram export, local configuration artifacts, and the original SURROUND-VIEW/TERRAIN-MEMORY/SEMANTIC-PLAN research files.
-- Ratify governance and document/ADR conventions with owner; agree on standard repository instructions.
+- Governance baseline accepted by the owner; establish shared repository instructions and review detailed document/ADR conventions as an evolving, separately controlled policy.
 - Prepare the Chariot System Definition and operational concept from evidence, with intended use, system boundary, test/operating assumptions and safety scope.
-- Establish requirements, architecture, interface ownership, dependency locking and migration plan. No prototype code move, architecture acceptance or physical deployment is authorized by this draft.
+- Establish requirements, architecture, interface ownership, dependency locking and migration plan. This governance baseline does not authorize prototype code migration, architecture acceptance or physical deployment.
